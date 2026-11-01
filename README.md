@@ -38,6 +38,7 @@ Requires Node.js 18 or newer.
 │   ├── ProjectsSection.vue  Software projects grid
 │   ├── SkillsSection.vue    Tools shown as icons
 │   ├── MarketingSection.vue Digital marketing process and services
+│   ├── WorkedWith.vue       "Previously worked with" logo strip
 │   ├── ExperienceSection.vue Work experience with company logos, grouped by year
 │   ├── TestimonialsSection.vue  Reviews (hidden until you add some)
 │   ├── InsightsSection.vue  Blog list (hidden until you add posts)

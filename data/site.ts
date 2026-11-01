@@ -23,6 +23,7 @@ export const profile = {
     "I'm a software engineer and digital marketer. I write clean, practical code, and I plan campaigns around real goals: traffic, leads and sales. Working in both areas means products I build are made to be found and used.",
   photo: "/images/profile.webp", // your photo lives at public/images/profile.webp
   initials: "EJ",
+  since: 2023, // year the career started; the About numbers are worked out from it
 };
 
 export const contact = {

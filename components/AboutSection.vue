@@ -1,14 +1,29 @@
 <script setup lang="ts">
-import { profile } from "~/data/site";
+import { profile, projects, experience } from "~/data/site";
+
+const years = new Date().getFullYear() - profile.since;
+const companies = new Set(experience.map((e: { company: string }) => e.company)).size;
 </script>
 
 <template>
   <section id="about" class="wrap section">
-    <RevealBlock class="section-head">
-      <p class="kicker">About</p>
-      <h2>Code and marketing, together</h2>
-      <p class="about-text">{{ profile.about }}</p>
-    </RevealBlock>
+    <div class="about-grid">
+      <RevealBlock>
+        <p class="kicker">About me</p>
+        <h2>Code and marketing, together</h2>
+        <p class="about-text">{{ profile.about }}</p>
+      </RevealBlock>
+      <RevealBlock>
+        <div class="about-side">
+          <div class="stats">
+            <div class="stat"><strong>{{ years }}+</strong><span>Years of<br />experience</span></div>
+            <div class="stat"><strong>{{ projects.length }}</strong><span>Software<br />projects</span></div>
+            <div class="stat"><strong>{{ companies }}</strong><span>Companies<br />worked with</span></div>
+          </div>
+          <p>I work across the whole journey: building the site, then planning the campaigns that get it found, used and paid for.</p>
+        </div>
+      </RevealBlock>
+    </div>
 
     <div class="duo">
       <RevealBlock>

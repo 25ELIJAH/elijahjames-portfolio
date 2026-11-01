@@ -6,6 +6,7 @@ import { testimonials, posts } from "~/data/site";
   <main id="top">
     <HeroSection />
     <AboutSection />
+    <WorkedWith />
     <ProjectsSection />
     <SkillsSection />
     <MarketingSection />
