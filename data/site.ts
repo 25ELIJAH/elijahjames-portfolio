@@ -225,18 +225,22 @@ export const engineering: { label: string; items: Tool[] }[] = [
 export const marketing = [
   {
     title: "Search (SEO)",
+    icon: "search",
     description: "Keyword research, on-page fixes and content plans that bring steady organic traffic.",
   },
   {
     title: "Social media",
+    icon: "social",
     description: "Content calendars and paid campaigns built around the audience you want to reach.",
   },
   {
     title: "Email & funnels",
+    icon: "mail",
     description: "Simple sequences that turn visitors into leads and leads into customers.",
   },
   {
     title: "Analytics",
+    icon: "chart",
     description: "Tracking and reporting so every decision is based on numbers, not guesses.",
   },
 ];
