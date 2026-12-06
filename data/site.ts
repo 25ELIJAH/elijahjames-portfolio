@@ -18,9 +18,9 @@ export const profile = {
   role: "Full-Stack Developer · Digital Marketer",
   rotating: ["Full-Stack Developer", "Digital Marketer"],
   tagline:
-    "I build websites, web apps and business systems, and run the marketing that gets them seen.",
+    "I'm a full-stack developer: I build apps, web apps, websites and systems. I'm also a digital marketer.",
   about:
-    "I'm a full-stack developer and digital marketer. I build websites, web apps and systems for businesses, and I plan the campaigns that bring in traffic, leads and sales. Doing both means what I build is made to be found and used.",
+    "I'm a full-stack developer and digital marketer. I build apps, web apps, websites and systems, and I plan the campaigns that bring in traffic, leads and sales. Doing both means what I build is made to be found and used.",
   photo: "/images/profile.webp", // your photo lives at public/images/profile.webp
   initials: "EJ",
   since: 2023, // year the career started; the About numbers are worked out from it
@@ -242,7 +242,7 @@ export const marketing = [
 export const services = [
   {
     title: "Web Development",
-    text: "Websites, web apps and business systems, built end to end: the interface, the server and the database behind it.",
+    text: "Apps, web apps, websites and systems, built end to end: the interface, the server and the database behind it.",
     icon: "code",
   },
   {
@@ -280,28 +280,28 @@ export const experience: Role[] = [
   {
     company: "Cemmax Building Supplies",
     logo: "/logos/cemmax.png",
-    title: "Head of Marketing and Full-Stack Developer",
+    title: "Head of Marketing",
     period: "August 2026 – December 2026",
     year: "2026",
     duties: [
-      "Built the company's website, web apps and internal systems as the full-stack developer.",
       "Planned, ran and optimised paid ads on Google and social media, and managed the ad budget.",
       "Managed the brand's social media pages and content calendar.",
       "Generated and followed up leads from ads, WhatsApp and online enquiries.",
-      "Improved SEO and online listings, tracked analytics and reported results to management.",
+      "Improved SEO and online listings, including the website and Google Business Profile.",
+      "Tracked analytics and reported campaign results to management.",
     ],
   },
   {
     company: "Seven SS Stars Solar",
     logo: "/logos/seven-ss-stars.png",
-    title: "Head of Marketing and Full-Stack Developer",
+    title: "Head of Marketing",
     period: "August 2026 – December 2026",
     year: "2026",
     duties: [
-      "Built the company's website, web apps and systems as the full-stack developer.",
       "Planned and ran paid ad campaigns to promote solar water heaters.",
       "Managed social media pages and created content that explained the benefits of solar water heating.",
       "Generated and followed up leads from ads, calls and WhatsApp.",
+      "Managed the company's online presence and customer messages.",
       "Tracked campaign performance and reported results to management.",
     ],
   },

@@ -14,7 +14,7 @@ import { profile } from "~/data/site";
         <ul class="about-points">
           <li>
             <h3>Full-stack developer</h3>
-            <p>Websites, web apps and business systems, from the interface to the server and database.</p>
+            <p>I build apps, web apps, websites and systems, from the interface to the server and database.</p>
           </li>
           <li>
             <h3>Digital marketer</h3>
