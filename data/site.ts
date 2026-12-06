@@ -11,17 +11,16 @@ export const settings = {
   whatsapp: "254740840018", // number with country code, digits only
   bookingUrl: "", // e.g. your Calendly link
   analyticsId: "", // Google Analytics measurement ID, e.g. "G-XXXXXXXXXX"
-  christmas: true, // festive theme: falling snow, string lights, red and green accents. Set to false after the season.
 };
 
 export const profile = {
   name: "Elijah James",
-  role: "Software Engineer · Digital Marketer",
-  rotating: ["Digital Marketer", "Software Engineer"],
+  role: "Full-Stack Developer · Digital Marketer",
+  rotating: ["Full-Stack Developer", "Digital Marketer"],
   tagline:
-    "I build web software and the marketing strategies that get it in front of the right people.",
+    "I build websites, web apps and business systems, and run the marketing that gets them seen.",
   about:
-    "I'm a software engineer and digital marketer. I write clean, practical code, and I plan campaigns around real goals: traffic, leads and sales. Working in both areas means products I build are made to be found and used.",
+    "I'm a full-stack developer and digital marketer. I build websites, web apps and systems for businesses, and I plan the campaigns that bring in traffic, leads and sales. Doing both means what I build is made to be found and used.",
   photo: "/images/profile.webp", // your photo lives at public/images/profile.webp
   initials: "EJ",
   since: 2023, // year the career started; the About numbers are worked out from it
@@ -243,7 +242,7 @@ export const marketing = [
 export const services = [
   {
     title: "Web Development",
-    text: "Websites, web apps and online stores built to be fast, clean and easy to manage, from the interface to the API behind it.",
+    text: "Websites, web apps and business systems, built end to end: the interface, the server and the database behind it.",
     icon: "code",
   },
   {
@@ -279,45 +278,31 @@ export type Role = {
 export const experience: Role[] = [
   // ---------- 2026 ----------
   {
-    company: "Brimax Solar Tech",
-    title: "Head of Marketing (Consultation)",
-    period: "September 2026 – Present",
-    year: "2026",
-    current: true,
-    duties: [
-      "Led the marketing strategy for the company's solar products and services.",
-      "Ran paid ad campaigns to bring in leads for solar installations.",
-      "Managed the brand, content and social media pages.",
-      "Followed up leads and worked with sales to turn enquiries into customers.",
-      "Tracked results and reported to management.",
-    ],
-  },
-  {
     company: "Cemmax Building Supplies",
     logo: "/logos/cemmax.png",
-    title: "Head of Marketing",
+    title: "Head of Marketing and Full-Stack Developer",
     period: "August 2026 – December 2026",
     year: "2026",
     duties: [
-      "Plan, run and optimise paid ads on Google and social media, and manage the ad budget.",
-      "Manage the brand's social media pages and content calendar.",
-      "Generate and follow up leads from ads, WhatsApp and online enquiries.",
-      "Improve SEO and online listings, including the website and Google Business Profile.",
-      "Track analytics and report campaign results to management.",
+      "Built the company's website, web apps and internal systems as the full-stack developer.",
+      "Planned, ran and optimised paid ads on Google and social media, and managed the ad budget.",
+      "Managed the brand's social media pages and content calendar.",
+      "Generated and followed up leads from ads, WhatsApp and online enquiries.",
+      "Improved SEO and online listings, tracked analytics and reported results to management.",
     ],
   },
   {
     company: "Seven SS Stars Solar",
     logo: "/logos/seven-ss-stars.png",
-    title: "Head of Marketing",
+    title: "Head of Marketing and Full-Stack Developer",
     period: "August 2026 – December 2026",
     year: "2026",
     duties: [
-      "Plan and run paid ad campaigns to promote solar water heaters.",
-      "Manage social media pages and create content that explains the benefits of solar water heating.",
-      "Generate and follow up leads from ads, calls and WhatsApp.",
-      "Manage the company's online presence and customer messages.",
-      "Track campaign performance and report results to management.",
+      "Built the company's website, web apps and systems as the full-stack developer.",
+      "Planned and ran paid ad campaigns to promote solar water heaters.",
+      "Managed social media pages and created content that explained the benefits of solar water heating.",
+      "Generated and followed up leads from ads, calls and WhatsApp.",
+      "Tracked campaign performance and reported results to management.",
     ],
   },
   {

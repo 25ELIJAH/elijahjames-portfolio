@@ -1,6 +1,6 @@
 # Elijah James — Portfolio
 
-Personal portfolio of **Elijah James**, software engineer and digital marketer.
+Personal portfolio of **Elijah James**, full-stack developer and digital marketer.
 
 **Live site:** https://elijahjamesportfloio.vercel.app
 
@@ -40,7 +40,6 @@ Requires Node.js 18 or newer.
 │   ├── MarketingSection.vue Digital marketing process and services
 │   ├── ServicesSection.vue  Three service cards
 │   ├── StatsBand.vue        Numbers band
-│   ├── SnowFall.vue         Falling snow (Christmas theme)
 │   ├── WorkedWith.vue       "Previously worked with" logo strip
 │   ├── ExperienceSection.vue Work experience with company logos, grouped by year
 │   ├── TestimonialsSection.vue  Reviews (hidden until you add some)
@@ -77,7 +76,6 @@ profile, contact details, projects, skills, experience, testimonials and blog po
 | `whatsapp` | Number with country code, digits only. Shows the WhatsApp icon and contact row. |
 | `bookingUrl` | Shows a "Book a call" link (e.g. Calendly). |
 | `analyticsId` | Loads Google Analytics (e.g. `G-XXXXXXXXXX`). |
-| `christmas` | Festive theme: falling snow, string lights, Santa hat on the logo, red and green accents. Set to `false` after the season. |
 
 Add entries to `testimonials` or `posts` and the Reviews and Insights sections appear automatically.
 

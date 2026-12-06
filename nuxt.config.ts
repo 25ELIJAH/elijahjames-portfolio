@@ -1,8 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 const siteUrl = "https://elijahjamesportfloio.vercel.app";
-const title = "Elijah James | Software Engineer & Digital Marketer";
+const title = "Elijah James | Full-Stack Developer & Digital Marketer";
 const description =
-  "Portfolio of Elijah James, a software engineer and digital marketer who builds web software and the marketing strategies that grow it.";
+  "Portfolio of Elijah James, a full-stack developer and digital marketer who builds websites, web apps and systems, and the marketing that grows them.";
 
 export default defineNuxtConfig({
   compatibilityDate: "2025-01-01",
@@ -24,8 +24,8 @@ export default defineNuxtConfig({
       ],
       script: [
         {
-          // The site is white only. Clear any dark-mode choice saved by an earlier version.
-          innerHTML: "try{localStorage.removeItem('theme')}catch(e){}",
+          // Light is the default. Dark is used only after the visitor switches it on with the toggle.
+          innerHTML: "try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}",
         },
       ],
       meta: [
