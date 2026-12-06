@@ -21,7 +21,7 @@ export const profile = {
     "I'm a full-stack developer: I build apps, web apps, websites and systems. I'm also a digital marketer.",
   about:
     "I'm a full-stack developer and digital marketer. I build apps, web apps, websites and systems, and I plan the campaigns that bring in traffic, leads and sales. Doing both means what I build is made to be found and used.",
-  photo: "/images/profile.webp", // your photo lives at public/images/profile.webp
+  photo: "/images/profile-cutout.webp", // your photo with the background removed, in public/images
   initials: "EJ",
   since: 2023, // year the career started; the About numbers are worked out from it
 };

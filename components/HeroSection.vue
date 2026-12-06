@@ -14,9 +14,11 @@ onMounted(() => {
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <p class="hello">Hi, I'm</p>
-        <h1>{{ profile.name }}</h1>
-        <p class="role-line">I'm a <TypeWriter :words="profile.rotating" /></p>
+        <p class="hello">Hi, welcome</p>
+        <h1>
+          <span class="h1-line">I'm {{ profile.name }},</span>
+          <span class="h1-line h1-role">a <TypeWriter :words="profile.rotating" /></span>
+        </h1>
         <p class="lead">{{ profile.tagline }}</p>
         <div class="actions">
           <a class="btn" href="#projects">View my work</a>
