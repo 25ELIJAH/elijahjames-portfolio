@@ -296,7 +296,7 @@ export const experience: Role[] = [
     company: "Cemmax Building Supplies",
     logo: "/logos/cemmax.png",
     title: "Head of Marketing",
-    period: "2026 · Past role",
+    period: "August 2026 – December 2026",
     year: "2026",
     duties: [
       "Plan, run and optimise paid ads on Google and social media, and manage the ad budget.",
@@ -310,7 +310,7 @@ export const experience: Role[] = [
     company: "Seven SS Stars Solar",
     logo: "/logos/seven-ss-stars.png",
     title: "Head of Marketing",
-    period: "2026 · Past role",
+    period: "August 2026 – December 2026",
     year: "2026",
     duties: [
       "Plan and run paid ad campaigns to promote solar water heaters.",
