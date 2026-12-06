@@ -52,7 +52,7 @@ Requires Node.js 18 or newer.
 └── public/                  Files served as-is
     ├── icons/               Tool logos (HTML5, React, Laravel, ...)
     ├── logos/               Company logos for the Experience section
-    ├── images/profile-cutout.webp  Your photo with the background removed (hero)
+    ├── images/profile.webp  Your photo (About section)
     ├── favicon.svg, og.png  Tab icon and link-preview image
     └── robots.txt, sitemap.xml
 ```
@@ -62,7 +62,7 @@ Requires Node.js 18 or newer.
 Everything you see on the site comes from [`data/site.ts`](data/site.ts):
 profile, contact details, projects, skills, experience, testimonials and blog posts.
 
-- **Photo:** replace `public/images/profile-cutout.webp` with a photo that has a transparent background (or change `photo` in `data/site.ts`).
+- **Photo:** replace `public/images/profile.webp` (or change `photo` in `data/site.ts`).
 - **Company logo:** add the image to `public/logos/` and set `logo` on that role in `data/site.ts`.
   Without a logo, the role shows the company's initials.
 - **New project:** add an entry to `projects`, then add its page to `public/sitemap.xml`.
