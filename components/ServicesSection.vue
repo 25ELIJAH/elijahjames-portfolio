@@ -14,17 +14,25 @@ const icons: Record<string, string> = {
     <RevealBlock class="section-head">
       <p class="kicker">What I offer</p>
       <h2>My Services</h2>
+      <p class="about-text">Software and marketing under one roof, so what I build is made to be found and used.</p>
     </RevealBlock>
     <div class="service-grid">
-      <div v-for="s in services" :key="s.title">
+      <div v-for="(s, i) in services" :key="s.title">
         <RevealBlock>
-          <div class="card service">
-            <span class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path :d="icons[s.icon]" /></svg>
-            </span>
+          <article class="service">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path :d="icons[s.icon]" /></svg>
+              </span>
+              <span class="service-num">{{ String(i + 1).padStart(2, "0") }}</span>
+            </div>
             <h3>{{ s.title }}</h3>
             <p>{{ s.text }}</p>
-          </div>
+            <ul class="service-points">
+              <li v-for="pt in s.points" :key="pt">{{ pt }}</li>
+            </ul>
+            <a class="service-link" href="#contact">Discuss a project <span aria-hidden="true">→</span></a>
+          </article>
         </RevealBlock>
       </div>
     </div>

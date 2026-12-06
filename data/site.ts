@@ -246,16 +246,19 @@ export const services = [
     title: "Web Development",
     text: "Apps, web apps, websites and systems, built end to end: the interface, the server and the database behind it.",
     icon: "code",
+    points: ["Websites and online stores", "Web apps and business systems", "Databases, APIs and hosting"],
   },
   {
     title: "Digital Marketing",
     text: "Strategy, SEO, social media and content that bring the right visitors to your business and keep them coming back.",
     icon: "growth",
+    points: ["SEO and content", "Social media management", "Email and sales funnels"],
   },
   {
     title: "Ads and Lead Generation",
     text: "Paid campaigns on Google and social media, plus lead follow-up, so enquiries turn into customers.",
     icon: "target",
+    points: ["Google and social media ads", "Lead follow-up", "Tracking and reporting"],
   },
 ];
 
