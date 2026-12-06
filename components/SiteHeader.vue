@@ -3,10 +3,10 @@ import { profile, testimonials, posts } from "~/data/site";
 
 const links = computed(() => [
   { to: "/#about", label: "About" },
-  { to: "/#projects", label: "Projects" },
-  { to: "/#skills", label: "Skills" },
-  { to: "/#marketing", label: "Marketing" },
+  { to: "/#skills", label: "Expertise" },
+  { to: "/#services", label: "Services" },
   { to: "/#experience", label: "Experience" },
+  { to: "/#projects", label: "Projects" },
   ...(testimonials.length ? [{ to: "/#testimonials", label: "Reviews" }] : []),
   ...(posts.length ? [{ to: "/#insights", label: "Insights" }] : []),
   { to: "/#contact", label: "Contact" },
@@ -30,7 +30,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
 <template>
   <header class="site-header" :class="{ scrolled, 'menu-open': open }">
     <div class="wrap nav">
-      <NuxtLink to="/" class="logo"><span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>{{ profile.name }}</NuxtLink>
+      <NuxtLink to="/" class="logo"><span class="logo-mark" aria-hidden="true">&lt;/&gt;<i class="hat"></i></span>{{ profile.name }}</NuxtLink>
 
       <nav :class="{ open }">
         <NuxtLink v-for="l in links" :key="l.to" :to="l.to" class="nav-link" @click="open = false">{{ l.label }}</NuxtLink>

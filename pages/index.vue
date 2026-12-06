@@ -6,11 +6,13 @@ import { testimonials, posts } from "~/data/site";
   <main id="top">
     <HeroSection />
     <AboutSection />
-    <WorkedWith />
-    <ProjectsSection />
     <SkillsSection />
+    <ServicesSection />
     <MarketingSection />
+    <StatsBand />
+    <WorkedWith />
     <ExperienceSection />
+    <ProjectsSection />
     <TestimonialsSection v-if="testimonials.length" />
     <InsightsSection v-if="posts.length" />
     <ContactSection />

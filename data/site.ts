@@ -11,6 +11,7 @@ export const settings = {
   whatsapp: "254740840018", // number with country code, digits only
   bookingUrl: "", // e.g. your Calendly link
   analyticsId: "", // Google Analytics measurement ID, e.g. "G-XXXXXXXXXX"
+  christmas: true, // festive theme: falling snow, string lights, red and green accents. Set to false after the season.
 };
 
 export const profile = {
@@ -239,6 +240,24 @@ export const marketing = [
   },
 ];
 
+export const services = [
+  {
+    title: "Web Development",
+    text: "Websites, web apps and online stores built to be fast, clean and easy to manage, from the interface to the API behind it.",
+    icon: "code",
+  },
+  {
+    title: "Digital Marketing",
+    text: "Strategy, SEO, social media and content that bring the right visitors to your business and keep them coming back.",
+    icon: "growth",
+  },
+  {
+    title: "Ads and Lead Generation",
+    text: "Paid campaigns on Google and social media, plus lead follow-up, so enquiries turn into customers.",
+    icon: "target",
+  },
+];
+
 export const marketingSteps = [
   { title: "Research", text: "Understand the audience, the market and the competition." },
   { title: "Strategy", text: "Set clear goals and pick the channels that fit them." },
@@ -260,12 +279,25 @@ export type Role = {
 export const experience: Role[] = [
   // ---------- 2026 ----------
   {
+    company: "Brimax Solar Tech",
+    title: "Head of Marketing (Consultation)",
+    period: "September 2026 – Present",
+    year: "2026",
+    current: true,
+    duties: [
+      "Led the marketing strategy for the company's solar products and services.",
+      "Ran paid ad campaigns to bring in leads for solar installations.",
+      "Managed the brand, content and social media pages.",
+      "Followed up leads and worked with sales to turn enquiries into customers.",
+      "Tracked results and reported to management.",
+    ],
+  },
+  {
     company: "Cemmax Building Supplies",
     logo: "/logos/cemmax.png",
     title: "Head of Marketing",
-    period: "August 2026 – Present",
+    period: "2026 · Past role",
     year: "2026",
-    current: true,
     duties: [
       "Plan, run and optimise paid ads on Google and social media, and manage the ad budget.",
       "Manage the brand's social media pages and content calendar.",
@@ -278,29 +310,14 @@ export const experience: Role[] = [
     company: "Seven SS Stars Solar",
     logo: "/logos/seven-ss-stars.png",
     title: "Head of Marketing",
-    period: "August 2026 – Present",
+    period: "2026 · Past role",
     year: "2026",
-    current: true,
     duties: [
       "Plan and run paid ad campaigns to promote solar water heaters.",
       "Manage social media pages and create content that explains the benefits of solar water heating.",
       "Generate and follow up leads from ads, calls and WhatsApp.",
       "Manage the company's online presence and customer messages.",
       "Track campaign performance and report results to management.",
-    ],
-  },
-  {
-    company: "Brimax Solar Tech",
-    title: "Head of Marketing (Consultation)",
-    period: "September 2026 – Present",
-    year: "2026",
-    current: true,
-    duties: [
-      "Led the marketing strategy for the company's solar products and services.",
-      "Ran paid ad campaigns to bring in leads for solar installations.",
-      "Managed the brand, content and social media pages.",
-      "Followed up leads and worked with sales to turn enquiries into customers.",
-      "Tracked results and reported to management.",
     ],
   },
   {

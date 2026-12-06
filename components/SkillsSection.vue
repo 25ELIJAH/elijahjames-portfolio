@@ -6,7 +6,7 @@ import { engineering } from "~/data/site";
   <section id="skills" class="wrap section">
     <RevealBlock class="section-head">
       <p class="kicker">What I work with</p>
-      <h2>Software Engineering</h2>
+      <h2>My Expertise</h2>
     </RevealBlock>
     <div class="skill-grid">
       <div v-for="s in engineering" :key="s.label">

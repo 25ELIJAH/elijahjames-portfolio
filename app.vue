@@ -4,6 +4,7 @@ import { profile, contact, settings } from "~/data/site";
 const gid = settings.analyticsId;
 
 useHead({
+  htmlAttrs: { class: settings.christmas ? "xmas" : "" },
   script: [
     // Structured data so search engines understand who this site is about.
     {
@@ -35,6 +36,7 @@ useHead({
 
 <template>
   <div>
+    <SnowFall v-if="settings.christmas" />
     <SiteHeader />
     <NuxtPage />
     <SiteFooter />
