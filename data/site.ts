@@ -21,7 +21,7 @@ export const profile = {
     "I build apps, web apps, websites and systems, and I run the digital marketing that brings customers to them.",
   about:
     "I'm a full-stack developer and digital marketer. I build apps, web apps, websites and systems, and I plan the campaigns that bring in traffic, leads and sales. Doing both means what I build is made to be found and used.",
-  photo: "/images/profile.webp", // your photo lives at public/images/profile.webp (shown in About)
+  photo: "/images/story.webp", // shown on the My Story page
   initials: "EJ",
   focus: "Full-stack development and digital marketing",
   stack: ["Vue", "React", "Node.js", "Laravel", "Python", "MongoDB"], // shown in the hero card
@@ -144,7 +144,7 @@ export const projects: Project[] = [
     role: "Built by me",
     url: "https://wajibu.uk/",
     description:
-      "Website for an ESG strategy, compliance and sustainability advisory firm based in London.",
+      "Website for an ESG strategy, compliance and sustainability advisory firm based in London. Client: Samuel Ori, CEO.",
     tags: ["Corporate website", "Consulting", "ESG"],
     links: [{ label: "Live site", href: "https://wajibu.uk/" }],
     details: {
@@ -433,4 +433,40 @@ export const contactServices = [
   "Paid advertising (ads)",
   "SEO (search optimisation)",
   "Other",
+];
+
+// "My Story" page text. Edit freely: each entry is a paragraph.
+export const story = {
+  intro: [
+    "I'm Elijah James, a full-stack developer and digital marketer based in Kenya. I build apps, web apps, websites and systems, and I run the marketing that brings customers to them.",
+    "I started in 2023 and have worked in both software and marketing ever since. Doing both means what I build is made to be found and used.",
+  ],
+  education: [
+    "I studied the Diploma in Software Development (Full Stack) at the Institute of Software Technologies. It gave me the full picture of an application: the interface people see, the server behind it and the database that holds the data.",
+    "I've kept learning on real projects since, picking up each new tool as the work needed it.",
+  ],
+  career: [
+    "My first job was as a Junior Web Developer at Liveal Africa in 2023. From there I moved into marketing, first as a Marketing Associate at Bebabeba Fleet and a Junior Campaign Strategist at Spiro, then in Head of Marketing roles at Kenty Furniture, ModernLux Furniture, Slims Arts and Design, Cemmax Building Supplies and Seven SS Stars Solar.",
+    "Through all of it I kept building websites and apps for clients and organisations.",
+  ],
+  people: [
+    "I work with business owners, organisations and development teams. One of my clients is Samuel Ori, the CEO of Wajibu, an ESG advisory firm in London, whose website I built.",
+    "I have also built, managed or co-developed work for Eagle's Wings Community Group, PCEA Kitengela Schools, ModernLux Furniture and FairPrice Furniture, and I worked with the development team on Zetesia.",
+  ],
+};
+
+// Client photos shown on the Work page.
+export const clients = [
+  {
+    name: "Samuel Ori",
+    title: "CEO of Wajibu",
+    place: "London, UK",
+    text: "I built the website for Wajibu, an ESG strategy, compliance and sustainability advisory firm.",
+    projectSlug: "wajibu",
+    photos: [
+      { src: "/images/wajibu-laugh.webp", alt: "Elijah James laughing with Samuel Ori, CEO of Wajibu" },
+      { src: "/images/wajibu-thumbs.webp", alt: "Elijah James and Samuel Ori, CEO of Wajibu, posing together" },
+      { src: "/images/wajibu-rooftop.webp", alt: "Samuel Ori, CEO of Wajibu, and Elijah James on a rooftop" },
+    ],
+  },
 ];

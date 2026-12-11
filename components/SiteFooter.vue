@@ -3,12 +3,10 @@ import { profile, contact } from "~/data/site";
 
 const year = new Date().getFullYear();
 const links = [
-  { to: "/#about", label: "About" },
-  { to: "/#skills", label: "Expertise" },
-  { to: "/#services", label: "Services" },
-  { to: "/#experience", label: "Experience" },
-  { to: "/#projects", label: "Projects" },
-  { to: "/#contact", label: "Contact" },
+  { to: "/", label: "Home" },
+  { to: "/about", label: "My Story" },
+  { to: "/work", label: "Work" },
+  { to: "/get-in-touch", label: "Let's Talk" },
 ];
 </script>
 
@@ -17,7 +15,7 @@ const links = [
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <NuxtLink to="/" class="logo"><span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>{{ profile.name }}</NuxtLink>
+          <NuxtLink to="/" class="logo"><span class="logo-script">{{ profile.name }}</span></NuxtLink>
           <p>{{ profile.role }}. I build apps, web apps, websites and systems, and run the marketing that grows them.</p>
           <SocialLinks />
         </div>
@@ -34,7 +32,7 @@ const links = [
           <ul>
             <li><a :href="`mailto:${contact.email}`">{{ contact.email }}</a></li>
             <li><a :href="`tel:${contact.phoneHref}`">{{ contact.phone }}</a></li>
-            <li><NuxtLink to="/#contact">Send a message</NuxtLink></li>
+            <li><NuxtLink to="/get-in-touch">Send a message</NuxtLink></li>
           </ul>
         </div>
       </div>

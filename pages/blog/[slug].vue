@@ -21,7 +21,7 @@ const date = new Date(post.date).toLocaleDateString("en-GB", { day: "numeric", m
 <template>
   <main class="page">
     <article class="wrap narrow">
-      <NuxtLink to="/#insights" class="link back"><span class="arrow back-arrow">←</span> All insights</NuxtLink>
+      <NuxtLink to="/" class="link back"><span class="arrow back-arrow">←</span> All insights</NuxtLink>
       <p class="kicker">{{ date }}</p>
       <h1 class="page-title">{{ post.title }}</h1>
       <p class="about-text">{{ post.summary }}</p>

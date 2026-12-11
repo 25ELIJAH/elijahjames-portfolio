@@ -22,7 +22,7 @@ useHead({
 <template>
   <main class="page">
     <div class="wrap narrow">
-      <NuxtLink to="/#projects" class="link back"><span class="arrow back-arrow">←</span> All projects</NuxtLink>
+      <NuxtLink to="/work" class="link back"><span class="arrow back-arrow">←</span> All projects</NuxtLink>
       <p class="kicker">{{ project.category }} project</p>
       <h1 class="page-title">{{ project.title }}</h1>
       <p v-if="project.role" class="role-badge">{{ project.role }}</p>

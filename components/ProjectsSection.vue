@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { projects } from "~/data/site";
+import { projects as allProjects } from "~/data/site";
+
+const props = defineProps<{ limit?: number; featured?: boolean }>();
+const projects = props.limit ? allProjects.slice(0, props.limit) : allProjects;
 
 const filters = ["All", ...new Set(projects.map((p) => p.role).filter(Boolean) as string[])];
 const active = ref("All");
@@ -14,11 +17,10 @@ const count = (f: string) => (f === "All" ? projects.length : projects.filter((p
     <div class="wrap">
       <RevealBlock class="section-head projects-head">
         <div>
-          <p class="kicker">Selected work</p>
-          <h2>Software Projects</h2>
+          <h2 class="display-title">{{ featured ? "Selected Work" : "Software Projects" }}</h2>
           <p class="about-text">Websites and apps I built, managed or helped develop. Each one is live.</p>
         </div>
-        <div v-if="filters.length > 2" class="filters" role="group" aria-label="Filter projects">
+        <div v-if="!featured && filters.length > 2" class="filters" role="group" aria-label="Filter projects">
           <button
             v-for="f in filters"
             :key="f"
@@ -50,6 +52,8 @@ const count = (f: string) => (f === "All" ? projects.length : projects.filter((p
           </div>
         </article>
       </div>
+
+      <p v-if="featured" class="more-row"><NuxtLink to="/work" class="btn btn-outline">View all work</NuxtLink></p>
     </div>
   </section>
 </template>
