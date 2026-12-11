@@ -12,7 +12,7 @@ type Tab = {
 };
 
 const tabs: Tab[] = [
-  { id: "dev", label: "Full-Stack Development", title: "Full-Stack Development", text: services[0].text, points: services[0].points },
+  { id: "dev", label: services[0].title, title: services[0].title, text: services[0].text, points: services[0].points },
   { id: "marketing", label: "Digital Marketing", title: "Digital Marketing", text: services[1].text, points: services[1].points, steps: marketingSteps },
   { id: "ads", label: "Ads and Lead Generation", title: "Ads and Lead Generation", text: services[2].text, points: services[2].points },
   { id: "tools", label: "Skills and Tools", title: "Skills and Tools", text: "The languages, frameworks and tools I use to build and ship full-stack projects.", tools: true },

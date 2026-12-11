@@ -50,6 +50,29 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "topcare-rudanric",
+    title: "Topcare Rudanric Wellness Centre",
+    category: "Software",
+    role: "Built by me",
+    url: "https://topcarerudanricwellnesscentreltd.co.ke/",
+    description:
+      "Website for a mental health and rehabilitation centre in Kitengela, with service pages, a consultation request form and a searchable resources section.",
+    tags: ["Healthcare", "Booking form", "Articles"],
+    links: [{ label: "Live site", href: "https://topcarerudanricwellnesscentreltd.co.ke/" }],
+    details: {
+      about:
+        "Topcare Rudanric Wellness Centre is a mental health and rehabilitation centre in Kitengela, Kajiado County. It offers counselling, psychiatric care and rehabilitation for individuals and families.",
+      role: "I built this website.",
+      features: [
+        "A page for each service, from individual counselling to psychiatric admissions and long-term rehabilitation",
+        "A consultation request form with a preferred contact method, a choice of service and clear consent, which states that sending it does not confirm an appointment",
+        "A resources section with article search and seven topic categories",
+        "Pages for the centre's approach, common questions, urgent help and the privacy policy",
+        "A WhatsApp chat button, opening hours, a map and directions",
+      ],
+    },
+  },
+  {
     slug: "eagles-wings-community",
     title: "Eagle's Wings Community Group",
     category: "Software",
@@ -247,7 +270,7 @@ export const marketing = [
 
 export const services = [
   {
-    title: "Web Development",
+    title: "Software Development",
     text: "Apps, web apps, websites and systems, built end to end: the interface, the server and the database behind it.",
     icon: "code",
     points: ["Websites and online stores", "Web apps and business systems", "Databases, APIs and hosting"],
@@ -424,8 +447,9 @@ export const posts: Post[] = [
 
 // Options in the contact form's "Service wanted" dropdown.
 export const contactServices = [
+  "Software development (apps and systems)",
   "Website development",
-  "Web application / system",
+  "Web application",
   "E-commerce website",
   "Website management and maintenance",
   "Digital marketing strategy",

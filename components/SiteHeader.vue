@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { profile } from "~/data/site";
-
 const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "My Story" },
@@ -27,7 +25,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
 <template>
   <header class="site-header" :class="{ scrolled, 'menu-open': open }">
     <div class="wrap nav">
-      <NuxtLink to="/" class="logo" :aria-label="`${profile.name}, home`"><span class="logo-script">{{ profile.name }}</span></NuxtLink>
+      <NuxtLink to="/" class="logo" aria-label="Elicodes, Elijah James: home"><BrandLogo /></NuxtLink>
 
       <nav :class="{ open }" aria-label="Main">
         <NuxtLink v-for="l in links" :key="l.to" :to="l.to" class="nav-link" :class="{ active: isActive(l.to) }" @click="open = false">{{ l.label }}</NuxtLink>

@@ -15,8 +15,8 @@ const links = [
     <div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <NuxtLink to="/" class="logo"><span class="logo-script">{{ profile.name }}</span></NuxtLink>
-          <p>{{ profile.role }}. I build apps, web apps, websites and systems, and run the marketing that grows them.</p>
+          <NuxtLink to="/" class="logo" aria-label="Elicodes, Elijah James: home"><BrandLogo tagline /></NuxtLink>
+          <p>{{ profile.name }}, full-stack developer and digital marketer. I build apps, web apps, websites and systems, and run the marketing that grows them.</p>
           <SocialLinks />
         </div>
 

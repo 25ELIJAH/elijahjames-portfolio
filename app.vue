@@ -12,6 +12,7 @@ useHead({
         "@context": "https://schema.org",
         "@type": "Person",
         name: profile.name,
+        alternateName: "Elicodes",
         url: settings.siteUrl,
         jobTitle: "Full-Stack Developer and Digital Marketer",
         email: contact.email,
