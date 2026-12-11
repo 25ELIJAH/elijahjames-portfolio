@@ -88,3 +88,9 @@ Pushing to `main` on GitHub triggers a Vercel build. If the site address ever ch
 
 Tool icons from [Devicon](https://devicon.dev). Company logos belong to their respective owners
 and are used only to show where the work was done.
+
+## Hero video credits
+
+The city footage behind the hero photo comes from Pexels (free to use under the Pexels licence) and was shrunk for the web:
+Nairobi aerial at sunset (Pexels video 29069375), Nyali Beach, Mombasa (28872224) and Westlands, Nairobi (15556119).
+To change the clips, put MP4 files in `public/videos/` and edit `heroVideos` in `data/site.ts`.

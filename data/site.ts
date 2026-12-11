@@ -498,4 +498,8 @@ export const clients = [
 // Looping city footage shown behind your cut-out photo in the hero banners.
 // Put MP4 files in public/videos/ and list them here; they play one after another.
 // Leave the list empty to show a plain dark backdrop instead.
-export const heroVideos: { src: string; city: string }[] = [];
+export const heroVideos: { src: string; city: string }[] = [
+  { src: "/videos/nairobi.mp4", city: "Nairobi" },
+  { src: "/videos/mombasa.mp4", city: "Mombasa" },
+  { src: "/videos/nairobi-westlands.mp4", city: "Nairobi, Westlands" },
+];

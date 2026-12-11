@@ -35,9 +35,16 @@ function onTime(e: Event, which: number) {
 onMounted(() => {
   if (!clips.length) return;
   const saver = (navigator as unknown as { connection?: { saveData?: boolean } }).connection?.saveData;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || saver) return;
+  if (saver) return;
   const first = els()[0];
   if (!first) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    // No movement for these visitors: show the first frame of the first clip as a still image.
+    first.addEventListener("loadeddata", () => (ready.value = true), { once: true });
+    first.src = clips[0].src;
+    first.load();
+    return;
+  }
   first.addEventListener("playing", () => (ready.value = true), { once: true });
   start(first, 0);
 });
