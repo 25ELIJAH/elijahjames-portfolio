@@ -25,7 +25,7 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
 <template>
   <header class="site-header" :class="{ scrolled, 'menu-open': open }">
     <div class="wrap nav">
-      <NuxtLink to="/" class="logo" aria-label="Elicodes, Elijah James: home"><BrandLogo /></NuxtLink>
+      <NuxtLink to="/" class="logo" aria-label="Elicodes, Elijah James: home"><BrandLogo tagline /></NuxtLink>
 
       <nav :class="{ open }" aria-label="Main">
         <NuxtLink v-for="l in links" :key="l.to" :to="l.to" class="nav-link" :class="{ active: isActive(l.to) }" @click="open = false">{{ l.label }}</NuxtLink>

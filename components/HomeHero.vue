@@ -16,7 +16,6 @@ const stats = [
 
     <div class="wrap home-hero-inner">
       <div class="home-hero-text">
-        <p class="hero-kicker">Based in Kenya</p>
         <h1>{{ profile.name }}</h1>
         <p class="home-hero-role">
           <span>{{ profile.rotating[0] }}</span>

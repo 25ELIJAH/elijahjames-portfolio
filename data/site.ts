@@ -38,6 +38,7 @@ export const contact = {
 
 export type Project = {
   slug: string;
+  cover?: string; // screenshot of the site, shown on the project card
   title: string;
   category: "Software" | "Marketing";
   role?: string; // your role on the project, shown as a badge
@@ -51,6 +52,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "topcare-rudanric",
+    cover: "/images/projects/topcare-rudanric.webp",
     title: "Topcare Rudanric Wellness Centre",
     category: "Software",
     role: "Built by me",
@@ -74,6 +76,7 @@ export const projects: Project[] = [
   },
   {
     slug: "eagles-wings-community",
+    cover: "/images/projects/eagles-wings-community.webp",
     title: "Eagle's Wings Community Group",
     category: "Software",
     role: "Built by me",
@@ -96,6 +99,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pcea-kitengela-schools",
+    cover: "/images/projects/pcea-kitengela-schools.webp",
     title: "PCEA Kitengela Township Schools",
     category: "Software",
     role: "Co-developed",
@@ -118,6 +122,7 @@ export const projects: Project[] = [
   },
   {
     slug: "modern-lux-furnitures",
+    cover: "/images/projects/modern-lux-furnitures.webp",
     title: "Modern Lux Furnitures",
     category: "Software",
     role: "Managed by me",
@@ -140,6 +145,7 @@ export const projects: Project[] = [
   },
   {
     slug: "fairprice-furniture",
+    cover: "/images/projects/fairprice-furniture.webp",
     title: "Fairprice Furniture Kenya",
     category: "Software",
     role: "Managed by me",
@@ -162,6 +168,7 @@ export const projects: Project[] = [
   },
   {
     slug: "wajibu",
+    cover: "/images/projects/wajibu.webp",
     title: "WAJIBU",
     category: "Software",
     role: "Built by me",
@@ -182,6 +189,7 @@ export const projects: Project[] = [
   },
   {
     slug: "zetesia",
+    cover: "/images/projects/zetesia.webp",
     title: "Zetesia",
     category: "Software",
     role: "Development team member",

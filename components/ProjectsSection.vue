@@ -18,7 +18,7 @@ const count = (f: string) => (f === "All" ? projects.length : projects.filter((p
       <RevealBlock class="section-head projects-head">
         <div>
           <h2 class="display-title">{{ featured ? "Selected Work" : "Software Projects" }}</h2>
-          <p class="about-text">Websites and apps I built, managed or helped develop. Each one is live.</p>
+          <p class="about-text">Websites and apps I built, managed or helped develop. Hover a project to see what I did.</p>
         </div>
         <div v-if="!featured && filters.length > 2" class="filters" role="group" aria-label="Filter projects">
           <button
@@ -38,17 +38,29 @@ const count = (f: string) => (f === "All" ? projects.length : projects.filter((p
             <span class="dots"><i></i><i></i><i></i></span>
             <span class="project-host">{{ host(p.url) }}</span>
           </div>
-          <div class="project-body">
-            <span v-if="p.role" class="project-role">{{ p.role }}</span>
-            <h3>{{ p.title }}</h3>
-            <p class="project-desc">{{ p.description }}</p>
-            <ul class="chips">
-              <li v-for="t in p.tags" :key="t" class="chip">{{ t }}</li>
-            </ul>
-          </div>
-          <div class="project-foot">
-            <a v-for="l in p.links" :key="l.label" :href="l.href" target="_blank" rel="noopener noreferrer" class="project-visit">{{ l.label }} <span aria-hidden="true">↗</span></a>
-            <NuxtLink :to="`/projects/${p.slug}`" class="project-more">Case study <span aria-hidden="true">→</span></NuxtLink>
+
+          <div class="project-cover">
+            <img v-if="p.cover" :src="p.cover" :alt="`${p.title} website home page`" width="1280" height="800" loading="lazy" />
+
+            <div class="project-reveal">
+              <span v-if="p.role" class="project-role">{{ p.role }}</span>
+              <h3>{{ p.title }}</h3>
+              <p class="project-desc">{{ p.description }}</p>
+              <div class="project-did">
+                <p class="project-did-label">What I did</p>
+                <p v-if="p.details.role">{{ p.details.role }}</p>
+                <ul>
+                  <li v-for="f in p.details.features.slice(0, 1)" :key="f">{{ f }}</li>
+                </ul>
+              </div>
+              <ul class="chips">
+                <li v-for="t in p.tags" :key="t" class="chip">{{ t }}</li>
+              </ul>
+              <div class="project-actions">
+                <a v-for="l in p.links.slice(0, 1)" :key="l.label" :href="l.href" target="_blank" rel="noopener noreferrer" class="btn project-live">Live site <span aria-hidden="true">↗</span></a>
+                <NuxtLink :to="`/projects/${p.slug}`" class="project-more">Case study <span aria-hidden="true">→</span></NuxtLink>
+              </div>
+            </div>
           </div>
         </article>
       </div>
