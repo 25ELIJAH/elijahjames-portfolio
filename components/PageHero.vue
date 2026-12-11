@@ -1,10 +1,10 @@
 <script setup lang="ts">
-defineProps<{ label: string; title: string; image: string; alt: string; position?: string }>();
+defineProps<{ label: string; title: string; cutout: string; alt: string; width: number; height: number }>();
 </script>
 
 <template>
   <section class="page-hero">
-    <img class="page-hero-photo" :src="image" :alt="alt" :style="{ objectPosition: position || '50% 25%' }" width="1200" height="1600" fetchpriority="high" />
+    <VideoBackdrop />
     <div class="wrap page-hero-inner">
       <div class="page-hero-text">
         <p class="page-hero-label">{{ label }}</p>
@@ -13,5 +13,6 @@ defineProps<{ label: string; title: string; image: string; alt: string; position
         <slot />
       </div>
     </div>
+    <img class="page-hero-person" :src="cutout" :alt="alt" :width="width" :height="height" fetchpriority="high" />
   </section>
 </template>

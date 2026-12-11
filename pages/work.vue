@@ -16,7 +16,7 @@ useHead({
 
 <template>
   <main id="top">
-    <PageHero label="Portfolio" title="My Work" image="/images/street.webp" alt="Elijah James standing outdoors under a blue sky" position="50% 35%" />
+    <PageHero label="Portfolio" title="My Work" cutout="/images/street-cut.webp" alt="Elijah James standing outdoors in sunglasses" :width="246" :height="515" />
 
     <ProjectsSection />
 

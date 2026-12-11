@@ -16,7 +16,7 @@ useHead({
 
 <template>
   <main id="top">
-    <PageHero label="Let's talk" title="Get in Touch" image="/images/field.webp" alt="Elijah James in a hat, leaning on a wall in the evening sun" position="50% 28%" />
+    <PageHero label="Let's talk" title="Get in Touch" cutout="/images/field-cut.webp" alt="Elijah James in a hat with his arms crossed" :width="540" :height="868" />
     <ContactSection />
   </main>
 </template>

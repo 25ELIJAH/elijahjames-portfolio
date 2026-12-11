@@ -16,7 +16,7 @@ useHead({
 
 <template>
   <main id="top">
-    <PageHero label="Biography" title="Meet Elijah James" image="/images/story.webp" alt="Elijah James in a grey hoodie, smiling slightly" position="50% 22%" />
+    <PageHero label="Biography" title="Meet Elijah James" cutout="/images/story-cut.webp" alt="Elijah James in a grey hoodie, smiling slightly" :width="579" :height="860" />
 
     <section class="wrap story">
       <RevealBlock class="story-block story-split">

@@ -21,7 +21,7 @@ export const profile = {
     "I build apps, web apps, websites and systems, and I run the digital marketing that brings customers to them.",
   about:
     "I'm a full-stack developer and digital marketer. I build apps, web apps, websites and systems, and I plan the campaigns that bring in traffic, leads and sales. Doing both means what I build is made to be found and used.",
-  photo: "/images/story.webp", // shown on the My Story page
+  photo: "/images/story-cut.webp", // cut-out photo used on the My Story page
   initials: "EJ",
   focus: "Full-stack development and digital marketing",
   stack: ["Vue", "React", "Node.js", "Laravel", "Python", "MongoDB"], // shown in the hero card
@@ -494,3 +494,8 @@ export const clients = [
     ],
   },
 ];
+
+// Looping city footage shown behind your cut-out photo in the hero banners.
+// Put MP4 files in public/videos/ and list them here; they play one after another.
+// Leave the list empty to show a plain dark backdrop instead.
+export const heroVideos: { src: string; city: string }[] = [];
